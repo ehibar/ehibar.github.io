@@ -1,0 +1,78 @@
+/* Estilos generales del cuerpo de la página */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif; /* Tipo de letra elegante */
+    color: #78faef; /* Color de texto gris oscuro */
+    background-color: #3a3a3a; /* Fondo suave */
+    background-image: url('IMG_20250821_180200.jpg'); /* Tu imagen de fondo */
+    background-size: cover; /* Ajusta la imagen para cubrir todo el fondo */
+    background-position: center; /* Centra la imagen */
+    background-attachment: fixed; /* Mantiene la imagen fija al hacer scroll */
+}
+
+/* Estilo del encabezado superior */
+.header {
+    width: 100%;
+    padding: 20px 0;
+    text-align: right;
+    background-color: rgba(86, 90, 89, 0.7); /* Fondo semi-transparente para los botones */
+    box-shadow: 0 4px 6px rgba(149, 235, 254, 0.1); /* Sombra sutil */
+    backdrop-filter: blur(5px); /* Efecto de desenfoque detrás del encabezado */
+}
+
+/* Estilo del menú de navegación */
+.navbar {
+    display: flex;
+    justify-content: flex-end; /* Alinea los botones a la derecha */
+    gap: 20px;
+    padding-right: 50px;
+}
+
+/* Estilo de los botones */
+.nav-button {
+    font-size: 1.2rem;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 50px; /* Bordes redondeados */
+    background-color: #79f7fe; /* Azul suave que combina con el cielo de la imagen */
+    color: rgb(4, 4, 4);
+    text-decoration: none; /* Sin subrayado */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-button:hover {
+    background-color: 2px solid rgba(124, 235, 252, 0.953); /* Color más oscuro al pasar el cursor */
+    transform: translateY(-2px); /* Efecto de "levantar" */
+}
+
+/* Contenido principal de la página */
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Altura para centrar el contenido */
+    text-align: center;
+}
+
+/* Caja de bienvenida */
+.welcome-box {
+    padding: 50px 80px;
+    background-color: rgba(102, 102, 102, 0.85); /* Fondo de la caja semitransparente */
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px); /* Desenfoque del fondo de la caja */
+    /* NUEVO: Agregar un borde */
+    border: 2px solid rgba(74, 230, 254, 0.953); /* Borde de 2px, sólido y de color azul oscuro */
+}
+
+.welcome-box h1 {
+    font-size: 3rem;
+    color: #26e3e3; /* Azul oscuro que resalta */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-titulo h1 {
+    color: rgb(91, 220, 249); /* Color de la letra del título */
+    margin: 0; /* Elimina los márgenes por defecto del h1 */
+}

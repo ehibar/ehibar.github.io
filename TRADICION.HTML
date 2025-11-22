@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Día de los Muertos | Tradición y Recuerdo</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap');
+
+        :root {
+            --color-principal: #FF5722;
+            --color-secundario: #FF9800;
+            --color-fondo: #FFF3E0;
+            --color-texto: #3E2723;
+            --color-neutro: #EFEBE9;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 0 2rem;
+            background-color: var(--color-principal);
+            color: white;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        /* --- Sección del Héroe --- */
+        .hero {
+            position: relative;
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('xantolo-chapulhuacanito-02.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        /* --- Sección de Información --- */
+        .info-section {
+            padding: 3rem 0;
+            background-color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--color-principal);
+        }
+
+        .info-section p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: justify;
+        }
+
+        /* --- Sección de Galería --- */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- Sección de Elementos --- */
+        .elementos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .elemento-card {
+            background-color: var(--color-neutro);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .elemento-card i {
+            font-size: 3rem;
+            color: var(--color-secundario);
+            margin-bottom: 1rem;
+        }
+
+        .elemento-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+        
+        /* --- Footer --- */
+        footer {
+            background-color: var(--color-texto);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        /* --- Responsividad --- */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .hero h2 { font-size: 2.5rem; }
+            h3 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Día de los Muertos</h1>
+        <p>Una tradición de vida y recuerdo</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Recordando a nuestros ancestros</h2>
+                <p>Un viaje de color, sabor y memoria</p>
+            </div>
+        </section>
+
+        ---
+
+        <section class="container info-section">
+            <h3>¿Qué es el Día de los Muertos?</h3>
+            <p>El Día de Muertos es una festividad mexicana que se celebra los días 1 y 2 de noviembre para honrar a los difuntos. A diferencia de un día de luto, esta es una celebración alegre y colorida, donde las familias se reúnen para dar la bienvenida a las almas de sus seres queridos, que se cree que regresan por una noche al mundo de los vivos. Es una mezcla de rituales prehispánicos y costumbres católicas.</p>
+        </section>
+
+        ---
+
+        <section class="container">
+            <h3>Galería de la Tradición</h3>
+            <div class="galeria">
+                <img src="images (1).jfif" alt="Altar de muertos con ofrendas">
+                <img src="images (1).jpg" alt="Calaveras de azúcar decoradas">
+                <img src="images (2).jpg" alt="Flores de cempasúchil en un cementerio">
+                <img src="images (3).jpg" alt="Familia celebrando en un panteón">
+                <img src="images.jfif" alt="Pan de muerto tradicional">
+                <img src="images.jpg" alt="Catrina elegantemente vestida">
+            </div>
+        </section>
+
+        ---
+
+        <section class="container">
+            <h3>Elementos Clave</h3>
+            <div class="elementos-grid">
+                <div class="elemento-card">
+                    <h4>El Altar de Ofrendas</h4>
+                    <p>Un espacio sagrado para recibir a las almas, decorado con fotos, velas y la comida favorita del difunto.</p>
+                </div>
+                <div class="elemento-card">
+                    <h4>Calaveras de Azúcar</h4>
+                    <p>Representan la dulzura de la vida después de la muerte. Se regalan con el nombre de personas vivas o muertas.</p>
+                </div>
+                <div class="elemento-card">
+                    <h4>Flor de Cempasúchil</h4>
+                    <p>Su color y aroma guían a las almas desde el cementerio hasta el altar de su hogar.</p>
+                </div>
+                <div class="elemento-card">
+                    <h4>Pan de Muerto</h4>
+                    <p>Un pan dulce, redondo y decorado con tiras que simulan huesos, un manjar para los vivos y los muertos.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; Tradicion chapulhuacanito</p>
+    </footer>
+
+</body>
+</html>

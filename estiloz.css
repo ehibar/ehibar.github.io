@@ -1,0 +1,107 @@
+/* Importar una fuente similar (opcional) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.conference-container {
+    display: flex;
+    align-items: center;
+    gap: 4rem; /* Espacio entre columnas */
+    max-width: 1100px;
+    padding: 2rem;
+}
+
+.image-gallery {
+    flex: 1; /* Ocupa la mitad del espacio */
+    display: grid; /* Usamos grid para posicionar las imágenes */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.text-content {
+    flex: 1; /* Ocupa la otra mitad */
+}
+/* Estilos del texto */
+.text-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.text-content .highlight {
+    color: #E6007E; /* Color magenta/rosa */
+}
+
+.text-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Estilo del botón */
+.btn-read-more {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-read-more:hover {
+    background-color: #E6007E;
+    color: white;
+    border-color: #E6007E;
+}
+
+/* Estilo y posición de las imágenes */
+.image-gallery img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.image-1 { border-radius: 30px 30px 0 30px; }
+.image-2 { border-radius: 30px 0 30px 30px; margin-top: -50px; } /* Desplazamiento para superponer */
+.image-3 { grid-column: span 2; border-radius: 30px; } /* Ocupa dos columnas */
+/* 1. Definimos la animación de "flotación" */
+@keyframes float {
+    0% {
+        transform: translateY(0px); /* Posición inicial */
+    }
+    50% {
+        transform: translateY(-15px); /* Sube 15px */
+    }
+    100% {
+        transform: translateY(0px); /* Vuelve a la posición inicial */
+    }
+}
+
+/* 2. Aplicamos la animación a las imágenes */
+.anim-float {
+    animation: float 6s ease-in-out infinite; /* Nombre, duración, tipo y repetición */
+}
+
+.anim-float-delay {
+    animation: float 6s ease-in-out infinite;
+    animation-delay: 1s; /* Empieza un segundo más tarde para un efecto asincrónico */
+}
+.image-gallery img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease; /* Transición suave */
+}
+
+.image-gallery img:hover {
+    transform: scale(1.05); /* Agranda la imagen un 5% */
+    box-shadow: 0 15px 30px rgba(230, 0, 126, 0.3); /* Sombra de color */
+}
